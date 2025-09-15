@@ -1,0 +1,17 @@
+version: "3.8"
+
+services:
+  api:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      DB_HOST: host.docker.internal  # assim o container acessa seu localhost (MySQL local)
+      DB_USER: dev
+      DB_PASSWORD: 93717713@BSPGroup
+      DB_NAME: b070405_enisaude
+      JWT_SECRET: eyJhbGciOiJIUzI1NiJ9.eyJSb2xlIjoiQWRtaW4iLCJJc3N1ZXIiOiJJc3N1ZXIiLCJVc2VybmFtZSI6IkphdmFJblVzZSIsImV4cCI6MTc1MDI0MTEwMSwiaWF0IjoxNzUwMjQxMTAxfQ.XYwYbtiJhv9_KCuPQXqgcEet5mAu84qrXvcFundeTp0
+    volumes:
+      - ./:/app
+    restart: unless-stopped

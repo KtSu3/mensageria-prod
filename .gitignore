@@ -1,0 +1,31 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# dotenv
+.env
+
+# Logs
+logs/
+*.log
+log.txt
+
+# Diretórios temporários
+tmp/
+temp/
+.cache/
+
+# Editor configs
+.vscode/
+.idea/
+.DS_Store
+
+# Sistema de migração, se gerar histórico em arquivos
+migrations_history/
+
+# Build/output
+dist/
+build/
